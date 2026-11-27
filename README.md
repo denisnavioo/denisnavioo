@@ -24,7 +24,7 @@
     <a href="https://landing.duo-planing.uk" target="_blank">
       <img src="https://img.shields.io/badge/DUO_WEBSITE-e15b3c?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Duo website" />
     </a>
-    <a href="./CV_Navio_Serrano_Denis_actualitzat.pdf" target="_blank" rel="noopener noreferrer">
+    <a href="./CV_Denis_Navio.pdf" target="_blank" rel="noopener noreferrer">
       <img src="https://img.shields.io/badge/OPEN_MY_CV-172554?style=for-the-badge&logo=adobeacrobatreader&logoColor=white" alt="Open my CV" />
     </a>
   </p>
