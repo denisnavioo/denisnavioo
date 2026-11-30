@@ -18,10 +18,10 @@
   </p>
 
   <p>
-    <a href="https://portfolio-denis.duo-planing.uk" target="_blank">
+    <a href="https://denisnavio.com" target="_blank">
       <img src="https://img.shields.io/badge/MY_PORTFOLIO-4b6186?style=for-the-badge&logo=googlechrome&logoColor=white" alt="My portfolio" />
     </a>
-    <a href="https://landing.duo-planing.uk" target="_blank">
+    <a href="https://duo.denisnavio.com" target="_blank">
       <img src="https://img.shields.io/badge/DUO_WEBSITE-e15b3c?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Duo website" />
     </a>
     <a href="./CV_Denis_Navio.pdf" target="_blank" rel="noopener noreferrer">
@@ -40,7 +40,7 @@
 </p>
 
 <p>
-  My most complete project so far is <a href="https://landing.duo-planing.uk"><b>Duo</b></a>, a private planner for two people that I built from scratch with Java and Spring Boot and that we use every day. You can see all my work in my <a href="https://portfolio-denis.duo-planing.uk"><b>portfolio</b></a>.
+  My most complete project so far is <a href="https://duo.denisnavio.com"><b>Duo</b></a>, a private planner for two people that I built from scratch with Java and Spring Boot and that we use every day. You can see all my work in my <a href="https://denisnavio.com"><b>portfolio</b></a>.
 </p>
 
 ## Contact
@@ -50,9 +50,9 @@
     <img src="https://img.shields.io/badge/Email-D14836?style=flat-square&logo=gmail&logoColor=white" alt="Email" />
     denisnavio12@gmail.com
   </a><br />
-  <a href="https://portfolio-denis.duo-planing.uk">
+  <a href="https://denisnavio.com">
     <img src="https://img.shields.io/badge/Portfolio-4b6186?style=flat-square&logo=googlechrome&logoColor=white" alt="Portfolio" />
-    portfolio-denis.duo-planing.uk
+    denisnavio.com
   </a><br />
   <a href="https://github.com/denisnavioo">
     <img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub" />
@@ -120,10 +120,10 @@
 <table>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://landing.duo-planing.uk" target="_blank"><b>Duo — A private planner for two</b></a><br><br>
+      <a href="https://duo.denisnavio.com" target="_blank"><b>Duo — A private planner for two</b></a><br><br>
       <img src="https://img.shields.io/badge/Personal_Project-0969da?style=flat-square" alt="Personal project" />
       <img src="https://img.shields.io/badge/In_use_every_day-2ea44f?style=flat-square" alt="In use every day" /><br><br>
-      <a href="https://landing.duo-planing.uk" target="_blank">
+      <a href="https://duo.denisnavio.com" target="_blank">
         <img src="duo-resumen.jpg" width="100%" alt="Duo summary screen with test data" />
       </a><br>
       <sub><i>Real screenshot with test data.</i></sub><br><br>
@@ -131,22 +131,22 @@
         A web app I built for my partner and me: shared plans that the other person accepts, weekly schedules, savings with the bank connected (PSD2, read-only), expenses with friends with Bizums checked against the bank, and phone notifications the evening before. Personal finances are only visible to their owner.
         Built with <b>Java 21</b>, <b>Spring Boot 4</b>, <b>Thymeleaf</b> and <b>H2</b>, with 71 automated tests and no frontend framework.
       </sub><br><br>
-      <a href="https://landing.duo-planing.uk" target="_blank"><img src="https://img.shields.io/badge/Website-e15b3c?style=flat-square&logo=googlechrome&logoColor=white" alt="Website" /></a>
+      <a href="https://duo.denisnavio.com" target="_blank"><img src="https://img.shields.io/badge/Website-e15b3c?style=flat-square&logo=googlechrome&logoColor=white" alt="Website" /></a>
       <a href="https://github.com/denisnavioo/duo" target="_blank"><img src="https://img.shields.io/badge/Source_code-181717?style=flat-square&logo=github&logoColor=white" alt="Source code" /></a>
       <img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white" alt="Java" />
       <img src="https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white" alt="Spring Boot" />
     </td>
     <td width="50%" valign="top">
-      <a href="https://portfolio-denis.duo-planing.uk" target="_blank"><b>My portfolio</b></a><br><br>
+      <a href="https://denisnavio.com" target="_blank"><b>My portfolio</b></a><br><br>
       <img src="https://img.shields.io/badge/Personal_Project-0969da?style=flat-square" alt="Personal project" />
       <img src="https://img.shields.io/badge/Live-2ea44f?style=flat-square" alt="Live" /><br><br>
-      <a href="https://portfolio-denis.duo-planing.uk" target="_blank">
+      <a href="https://denisnavio.com" target="_blank">
         <img src="portfolio.jpg" width="100%" alt="Portfolio home page" />
       </a><br><br>
       <sub>
-        My personal website: who I am, the technologies I use, my projects and what I am learning now. A static site with HTML, compiled Tailwind CSS and a little JavaScript, with no external CDNs, a strict security policy, and hosted on <b>Cloudflare Pages</b>. The <a href="https://landing.duo-planing.uk">Duo website</a> is built the same way.
+        My personal website: who I am, the technologies I use, my projects and what I am learning now. A static site with HTML, compiled Tailwind CSS and a little JavaScript, with no external CDNs, a strict security policy, and hosted on <b>Cloudflare Pages</b>. The <a href="https://duo.denisnavio.com">Duo website</a> is built the same way.
       </sub><br><br>
-      <a href="https://portfolio-denis.duo-planing.uk" target="_blank"><img src="https://img.shields.io/badge/Website-4b6186?style=flat-square&logo=googlechrome&logoColor=white" alt="Website" /></a>
+      <a href="https://denisnavio.com" target="_blank"><img src="https://img.shields.io/badge/Website-4b6186?style=flat-square&logo=googlechrome&logoColor=white" alt="Website" /></a>
       <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white" alt="HTML5" />
       <img src="https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white" alt="Tailwind CSS" />
       <img src="https://img.shields.io/badge/Cloudflare_Pages-F38020?style=flat-square&logo=cloudflarepages&logoColor=white" alt="Cloudflare Pages" />
